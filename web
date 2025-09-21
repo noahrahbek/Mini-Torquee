@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mini Torque – Modelbiler</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg-dark:#0b0b0b;
+  --text-light:#fff;
+  --accent:#e50914;
+  --radius:12px;
+  --container:1200px;
+  --font:'Poppins',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body,html{height:100%;font-family:var(--font);background:var(--bg-dark);color:var(--text-light);overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+
+/* ---------- INTRO ---------- */
+#intro{
+  position:fixed;top:0;left:0;width:100%;height:100%;
+  display:flex;align-items:center;justify-content:center;
+  background:black;z-index:100;
+  overflow:hidden;cursor:pointer;
+}
+#intro video{
+  position:absolute;top:50%;left:50%;min-width:100%;min-height:100%;
+  transform:translate(-50%,-50%);
+  object-fit:cover;
+}
+#intro::after{
+  content:\"\";position:absolute;top:0;left:0;width:100%;height:100%;
+  background:rgba(0,0,0,.4);
+}
+.enter-text{
+  position:relative;z-index:2;
+  font-size:6vw;
+  color:white;
+  font-style:italic;
+  font-weight:700;
+  transform:skew(-8deg);
+  text-shadow:0 0 20px rgba(0,0,0,0.7);
+  user-select:none;
+}
+
+/* ---------- MAIN ---------- */
+header{
+  padding:40px 0;
+  text-align:center;
+}
+.logo{
+  font-style:italic;font-weight:700;
+  text-transform:uppercase;
+  line-height:1;
+  font-size:60px;
+}
+.logo span{display:block;}
+.shop-cta{
+  margin:40px auto;
+  display:inline-block;
+  background:var(--accent);
+  padding:20px 60px;
+  border-radius:var(--radius);
+  font-weight:700;
+  font-size:24px;
+  transition:.3s;
+}
+.shop-cta:hover{background:#ff1f2c}
+
+/* ---------- PRODUCTS ---------- */
+.products{
+  max-width:var(--container);
+  margin:60px auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+  padding:0 20px;
+}
+.product{
+  background:#151515;
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(0,0,0,.3);
+  text-align:center;
+}
+.product img{width:100%;height:180px;object-fit:cover;}
+.product h3{margin:16px 0 8px;}
+.product p{color:#aaa;font-size:14px;padding:0 12px 12px;}
+.product button{
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:12px 30px;
+  margin-bottom:20px;
+  border-radius:var(--radius);
+  font-weight:700;
+  cursor:pointer;
+  transition:.3s;
+}
+.product button:hover{background:#ff1f2c}
+
+footer{
+  text-align:center;
+  padding:40px;
+  color:#777;
+}
+</style>
+</head>
+<body>
+
+<!-- INTRO VIDEO -->
+<div id="intro">
+  <video autoplay muted playsinline loop src="assets/_prompt_a_202509210002.mp4"></video>
+  <div class="enter-text">ENTER</div>
+</div>
+
+<!-- MAIN CONTENT -->
+<header>
+  <div class="logo"><span>MINI</span><span>TORQUE</span></div>
+  <a href="#shop" class="shop-cta">SHOP</a>
+</header>
+
+<section id="shop" class="products">
+  <!-- Produktliste -->
+  <div class="product">
+    <img src="assets/cars/porsche-911-gt3rs-black.jpg" alt="Porsche 911 GT3 RS sort">
+    <h3>Porsche 911 GT3 RS (Sort)</h3>
+    <p>Klassisk racer i sort. 1:18 model.</p>
+    <button>Køb (Demo)</button>
+  </div>
+  <div class="product">
+    <img src="assets/cars/porsche-911-gt3rs-white.jpg" alt="Porsche 911 GT3 RS hvid">
+    <h3>Porsche 911 GT3 RS (Hvid)</h3>
+    <p>Klassisk racer i hvid. 1:18 model.</p>
+    <button>Køb (Demo)</button>
+  </div>
+  <div class="product">
+    <img src="assets/cars/ferrari-testarossa.jpg" alt="Ferrari Testarossa">
+    <h3>Ferrari Testarossa</h3>
+    <p>Italiensk ikon fra 80'erne. 1:18 model.</p>
+    <button>Køb (Demo)</button>
+  </div>
+  <div class="product">
+    <img src="assets/cars/porsche-930-turbo.jpg" alt="Porsche 930 Turbo">
+    <h3>Porsche 930 Turbo</h3>
+    <p>Klassisk turbo fra 70'erne. 1:18 model.</p>
+    <button>Køb (Demo)</button>
+  </div>
+  <div class="product">
+    <img src="assets/cars/aston-martin-v8.jpg" alt="Aston Martin V8 Vantage">
+    <h3>Aston Martin V8 Vantage</h3>
+    <p>Britisk elegance. 1:18 model.</p>
+    <button>Køb (Demo)</button>
+  </div>
+  <div class="product">
+    <img src="assets/cars/ford-mustang-gen1.jpg" alt="Ford Mustang (First Generation)">
+    <h3>Ford Mustang (First Gen)</h3>
+    <p>Amerikansk klassiker. 1:18 model.</p>
+    <button>Køb (Demo)</button>
+  </div>
+  <div class="product">
+    <img src="assets/cars/porsche-911.jpg" alt="Porsche 911">
+    <h3>Porsche 911</h3>
+    <p>Tidløs tysk sportsvogn. 1:18 model.</p>
+    <button>Køb (Demo)</button>
+  </div>
+  <div class="product">
+    <img src="assets/cars/ferrari-f40.jpg" alt="Ferrari F40">
+    <h3>Ferrari F40</h3>
+    <p>Ultimativ 80'er supercar. 1:18 model.</p>
+    <button>Køb (Demo)</button>
+  </div>
+  <div class="product">
+    <img src="assets/cars/mercedes-300sl.jpg" alt="Mercedes-Benz 300 SL">
+    <h3>Mercedes-Benz 300 SL</h3>
+    <p>Gullwing-klassiker. 1:18 model.</p>
+    <button>Køb (Demo)</button>
+  </div>
+</section>
+
+<footer>&copy; <span id="year"></span> MINI TORQUE – Alle rettigheder forbeholdes</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('intro').addEventListener('click',()=>{
+   document.getElementById('intro').style.transition='opacity 1s ease';
+   document.getElementById('intro').style.opacity='0';
+   setTimeout(()=>{document.getElementById('intro').style.display='none';},1000);
+});
+</script>
+</body>
+</html>
